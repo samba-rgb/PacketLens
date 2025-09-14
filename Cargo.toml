@@ -1,0 +1,10 @@
+[package]
+name = "PacketLens"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pcap = "0.10"
+etherparse = "0.12"
+ratatui = "0.24"
+crossterm = "0.27"
